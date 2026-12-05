@@ -530,6 +530,11 @@
     "date": "2026-09-23"
   },
   {
+    "name": "A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-December-4-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-December-4-2026/paper.pdf",
+    "date": "2026-12-05"
+  },
+  {
     "name": "A-spectral-gap-throughout-the-high-temperature-Sherrington-Kirkpatrick-phase-September-24-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/A-spectral-gap-throughout-the-high-temperature-Sherrington-Kirkpatrick-phase-September-24-2026/main.pdf",
     "date": "2026-09-24"
@@ -1495,6 +1500,11 @@
     "date": "2026-10-04"
   },
   {
+    "name": "Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "date": "2026-12-05"
+  },
+  {
     "name": "Expected-amenable-subalgebras-preserving-core-commutants-September-23-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/Expected-amenable-subalgebras-preserving-core-commutants-September-23-2026/Expected-amenable-subalgebras-preserving-core-commutants-September-23-2026.pdf",
     "date": "2026-09-23"
@@ -1768,6 +1778,11 @@
     "name": "Global-quantum-geometric-Langlands-at-irrational-level-October-4-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/Global-quantum-geometric-Langlands-at-irrational-level-October-4-2026/quantum-langlands.pdf",
     "date": "2026-10-04"
+  },
+  {
+    "name": "Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/paper.pdf",
+    "date": "2026-12-05"
   },
   {
     "name": "Goldfelds-analytic-density-conjecture-and-the-2-converse-for-elliptic-curves-October-7-2026",
@@ -2298,6 +2313,11 @@
     "name": "Polynomial-Time-Unitary-Synthesis-from-a-Boolean-Oracle-October-5-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/Polynomial-Time-Unitary-Synthesis-from-a-Boolean-Oracle-October-5-2026/paper.pdf",
     "date": "2026-10-05"
+  },
+  {
+    "name": "Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf",
+    "date": "2026-12-05"
   },
   {
     "name": "Polynomial-removal-fails-for-ordered-binary-matrices-September-25-2026",
@@ -3275,6 +3295,11 @@
     "date": "2026-09-25"
   },
   {
+    "name": "The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/paper.pdf",
+    "date": "2026-12-05"
+  },
+  {
     "name": "The-cotype-cotype-conjecture-under-the-approximation-property-September-23-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/The-cotype-cotype-conjecture-under-the-approximation-property-September-23-2026/paper.pdf",
     "date": "2026-09-23"
@@ -3333,6 +3358,11 @@
     "name": "The-equivariant-cohomological-Hikita-conjecture-for-arbitrary-quivers-September-24-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/The-equivariant-cohomological-Hikita-conjecture-for-arbitrary-quivers-September-24-2026/main.pdf",
     "date": "2026-09-24"
+  },
+  {
+    "name": "The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf",
+    "date": "2026-12-05"
   },
   {
     "name": "The-exact-reconstruction-threshold-for-the-three-state-symmetric-channel-September-25-2026",
