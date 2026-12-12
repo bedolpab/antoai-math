@@ -625,9 +625,44 @@
     "date": "2026-09-24"
   },
   {
+    "name": "Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/figure-equality-square-and-comparison-point.pdf",
+    "date": "2026-12-12"
+  },
+  {
+    "name": "Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/figure-first-square-of-the-hodge-grid.pdf",
+    "date": "2026-12-12"
+  },
+  {
+    "name": "Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/figure-translation-of-address-digits.pdf",
+    "date": "2026-12-12"
+  },
+  {
+    "name": "Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/figure-two-meshes-in-the-square-estimate.pdf",
+    "date": "2026-12-12"
+  },
+  {
+    "name": "Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/figure-weight-one-path-and-joins.pdf",
+    "date": "2026-12-12"
+  },
+  {
+    "name": "Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/paper.pdf",
+    "date": "2026-12-12"
+  },
+  {
     "name": "Algebraic-Kuga-Satake-correspondences-and-Hodge-conjectures-on-a-K3-quadratic-locus-September-30-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-Kuga-Satake-correspondences-and-Hodge-conjectures-on-a-K3-quadratic-locus-September-30-2026/paper.pdf",
     "date": "2026-09-30"
+  },
+  {
+    "name": "Algebraic-independence-of-odd-zeta-values-December-11-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+    "date": "2026-12-12"
   },
   {
     "name": "Algebraicity-of-Kuga-Satake-Correspondences-for-K3-Surfaces-October-3-2026",
@@ -893,6 +928,11 @@
     "name": "Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026/paper.pdf",
     "date": "2026-10-03"
+  },
+  {
+    "name": "Arithmetic-tensor-geometry-December-11-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf",
+    "date": "2026-12-12"
   },
   {
     "name": "Arithmeticity-of-twisted-finite-correspondences-for-lattices-over-local-fields-September-23-2026",
@@ -1338,6 +1378,11 @@
     "name": "Edit-Distance-in-l1-Matching-Bounds-up-to-Constants-in-the-Exponent-September-27-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/Edit-Distance-in-l1-Matching-Bounds-up-to-Constants-in-the-Exponent-September-27-2026/paper.pdf",
     "date": "2026-09-27"
+  },
+  {
+    "name": "Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf",
+    "date": "2026-12-12"
   },
   {
     "name": "Electromagnetic-tails-and-the-Kerr-Newman-Penrose-inequality-October-5-2026",
@@ -2110,6 +2155,31 @@
     "date": "2026-09-23"
   },
   {
+    "name": "Monodromy-and-algebraic-relations-among-periods-December-11-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/build/figure-euclidean-equality-case.pdf",
+    "date": "2026-12-12"
+  },
+  {
+    "name": "Monodromy-and-algebraic-relations-among-periods-December-11-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/build/figure-horizontal-increments-in-the-grid.pdf",
+    "date": "2026-12-12"
+  },
+  {
+    "name": "Monodromy-and-algebraic-relations-among-periods-December-11-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/build/figure-reduced-central-fiber.pdf",
+    "date": "2026-12-12"
+  },
+  {
+    "name": "Monodromy-and-algebraic-relations-among-periods-December-11-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/build/figure-triangular-output-on-one-window.pdf",
+    "date": "2026-12-12"
+  },
+  {
+    "name": "Monodromy-and-algebraic-relations-among-periods-December-11-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf",
+    "date": "2026-12-12"
+  },
+  {
     "name": "Nagatas-Conjecture-for-Plane-Curves-September-23-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/Nagatas-Conjecture-for-Plane-Curves-September-23-2026/main.pdf",
     "date": "2026-09-23"
@@ -2645,6 +2715,11 @@
     "date": "2026-09-26"
   },
   {
+    "name": "Schanuels-conjecture-December-11-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+    "date": "2026-12-12"
+  },
+  {
     "name": "Schnell-fiber-spaces-and-good-canonical-models-September-24-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/Schnell-fiber-spaces-and-good-canonical-models-September-24-2026/paper.pdf",
     "date": "2026-09-24"
@@ -3170,6 +3245,11 @@
     "date": "2026-09-23"
   },
   {
+    "name": "The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/paper.pdf",
+    "date": "2026-12-12"
+  },
+  {
     "name": "The-PCP-for-PPAD-conjecture-a-quasilinear-reduction-September-25-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/The-PCP-for-PPAD-conjecture-a-quasilinear-reduction-September-25-2026/paper.pdf",
     "date": "2026-09-25"
@@ -3260,6 +3340,11 @@
     "date": "2026-09-23"
   },
   {
+    "name": "The-abc-conjecture-December-11-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "date": "2026-12-12"
+  },
+  {
     "name": "The-abelianity-conjecture-for-special-compact-Kahler-manifolds-September-23-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/The-abelianity-conjecture-for-special-compact-Kahler-manifolds-September-23-2026/paper.pdf",
     "date": "2026-09-23"
@@ -3293,6 +3378,11 @@
     "name": "The-complexity-of-identifying-a-graph-by-Weisfeiler-Leman-refinement-September-25-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/The-complexity-of-identifying-a-graph-by-Weisfeiler-Leman-refinement-September-25-2026/paper.pdf",
     "date": "2026-09-25"
+  },
+  {
+    "name": "The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf",
+    "date": "2026-12-12"
   },
   {
     "name": "The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026",
@@ -3368,6 +3458,11 @@
     "name": "The-exact-reconstruction-threshold-for-the-three-state-symmetric-channel-September-25-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/The-exact-reconstruction-threshold-for-the-three-state-symmetric-channel-September-25-2026/paper.pdf",
     "date": "2026-09-25"
+  },
+  {
+    "name": "The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf",
+    "date": "2026-12-12"
   },
   {
     "name": "The-first-lattice-correction-to-Blochs-law-October-5-2026",
@@ -3503,6 +3598,11 @@
     "name": "The-ordinary-double-point-gap-in-every-dimension-September-24-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/The-ordinary-double-point-gap-in-every-dimension-September-24-2026/paper.pdf",
     "date": "2026-09-24"
+  },
+  {
+    "name": "The-p-adic-Schanuel-conjecture-December-11-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-p-adic-Schanuel-conjecture-December-11-2026/paper.pdf",
+    "date": "2026-12-12"
   },
   {
     "name": "The-p-adic-section-conjecture-October-6-2026",
@@ -3888,6 +3988,11 @@
     "name": "Virtual-compact-specialness-of-hyperbolic-one-relator-groups-September-25-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/Virtual-compact-specialness-of-hyperbolic-one-relator-groups-September-25-2026/paper.pdf",
     "date": "2026-09-25"
+  },
+  {
+    "name": "Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf",
+    "date": "2026-12-12"
   },
   {
     "name": "Weak-Hessian-bounds-along-every-geodesic-in-RCD-spaces-September-24-2026",
