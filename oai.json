@@ -605,6 +605,11 @@
     "date": "2026-09-30"
   },
   {
+    "name": "Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/paper.pdf",
+    "date": "2026-12-15"
+  },
+  {
     "name": "Absolutely-Continuous-Spectrum-for-Weak-Disorder-Anderson-Models-in-Dimensions-at-Least-Three-September-23-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/Absolutely-Continuous-Spectrum-for-Weak-Disorder-Anderson-Models-in-Dimensions-at-Least-Three-September-23-2026/paper.pdf",
     "date": "2026-09-23"
@@ -978,6 +983,11 @@
     "name": "Baumslag-Solitar-free-one-relator-groups-are-hyperbolic-September-25-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/Baumslag-Solitar-free-one-relator-groups-are-hyperbolic-September-25-2026/paper.pdf",
     "date": "2026-09-25"
+  },
+  {
+    "name": "Beals-conjecture-and-primes-of-order-three-December-14-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+    "date": "2026-12-15"
   },
   {
     "name": "Beyond-the-Square-Root-Exponent-for-Depth-Three-Boolean-Circuits-September-23-2026",
@@ -2810,6 +2820,11 @@
     "date": "2026-09-25"
   },
   {
+    "name": "Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/paper.pdf",
+    "date": "2026-12-15"
+  },
+  {
     "name": "Simultaneous-primitive-roots-a-conditional-lower-bound-for-prime-bases-October-4-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/Simultaneous-primitive-roots-a-conditional-lower-bound-for-prime-bases-October-4-2026/simultaneous-primitive-roots-conditional-lower-bound-prime-bases.pdf",
     "date": "2026-10-04"
@@ -3123,6 +3138,11 @@
     "name": "The-E-times-CM-Component-of-Zilber-Pink-for-Curves-in-A2-September-24-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/The-E-times-CM-Component-of-Zilber-Pink-for-Curves-in-A2-September-24-2026/paper.pdf",
     "date": "2026-09-24"
+  },
+  {
+    "name": "The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf",
+    "date": "2026-12-15"
   },
   {
     "name": "The-Euclidean-Steinitz-Bergstrom-theorem-September-24-2026",
