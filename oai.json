@@ -1675,6 +1675,11 @@
     "date": "2026-09-27"
   },
   {
+    "name": "Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/paper.pdf",
+    "date": "2026-12-20"
+  },
+  {
     "name": "Fixed-Points-of-Nonexpansive-Maps-in-Reflexive-Banach-Spaces-September-24-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/Fixed-Points-of-Nonexpansive-Maps-in-Reflexive-Banach-Spaces-September-24-2026/paper.pdf",
     "date": "2026-09-24"
@@ -2278,6 +2283,11 @@
     "name": "Numerical-semiampleness-of-nef-adjoint-classes-on-compact-Kahler-manifolds-October-6-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/Numerical-semiampleness-of-nef-adjoint-classes-on-compact-Kahler-manifolds-October-6-2026/numerical-generalized-abundance.pdf",
     "date": "2026-10-06"
+  },
+  {
+    "name": "On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf",
+    "date": "2026-12-20"
   },
   {
     "name": "One-Rational-Matrix-Hitting-Point-for-Noncommutative-Formulas-September-24-2026",
@@ -3310,6 +3320,11 @@
     "date": "2026-09-24"
   },
   {
+    "name": "The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf",
+    "date": "2026-12-20"
+  },
+  {
     "name": "The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026/main.pdf",
     "date": "2026-10-07"
@@ -3353,6 +3368,11 @@
     "name": "The-Subcritical-Henon-Lane-Emden-Conjecture-September-24-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/The-Subcritical-Henon-Lane-Emden-Conjecture-September-24-2026/paper.pdf",
     "date": "2026-09-24"
+  },
+  {
+    "name": "The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf",
+    "date": "2026-12-20"
   },
   {
     "name": "The-Unique-Games-Theorem-September-23-2026",
