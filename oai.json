@@ -1680,6 +1680,11 @@
     "date": "2026-09-25"
   },
   {
+    "name": "Finite-tests-for-Euclidean-distance-colorings-December-9-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Finite-tests-for-Euclidean-distance-colorings-December-9-2026/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
     "name": "Finite-triangular-approximation-of-radial-sweeps-September-27-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/Finite-triangular-approximation-of-radial-sweeps-September-27-2026/main.pdf",
     "date": "2026-09-27"
@@ -2230,6 +2235,11 @@
     "date": "2026-10-05"
   },
   {
+    "name": "Newtonian-explosions-and-superlinear-escape-in-the-semiclassical-limit-December-29-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Newtonian-explosions-and-superlinear-escape-in-the-semiclassical-limit-December-29-2026/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
     "name": "No-bigeodesics-in-planar-first-passage-percolation-September-24-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/No-bigeodesics-in-planar-first-passage-percolation-September-24-2026/main.pdf",
     "date": "2026-09-24"
@@ -2715,6 +2725,31 @@
     "date": "2026-09-24"
   },
   {
+    "name": "Robust-blowup-in-unforced-3D-Navier-Stokes-I-Vorticity-preparation-by-potential-flows-December-28-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-I-Vorticity-preparation-by-potential-flows-December-28-2026/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "Robust-blowup-in-unforced-3D-Navier-Stokes-II-Harmonic-fields-generated-by-vortex-layers-December-28-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-II-Harmonic-fields-generated-by-vortex-layers-December-28-2026/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "Robust-blowup-in-unforced-3D-Navier-Stokes-III-Pressure-feedback-in-a-viscous-shear-flow-December-28-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-III-Pressure-feedback-in-a-viscous-shear-flow-December-28-2026/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "Robust-blowup-in-unforced-3D-Navier-Stokes-IV-Stability-of-a-self-sustaining-cascade-December-28-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-IV-Stability-of-a-self-sustaining-cascade-December-28-2026/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "Robust-blowup-in-unforced-3D-Navier-Stokes-V-Returning-profiles-and-control-across-viscosities-December-28-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-V-Returning-profiles-and-control-across-viscosities-December-28-2026/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
     "name": "Rokhlins-multiple-mixing-problem-for-one-transformation-September-23-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/Rokhlins-multiple-mixing-problem-for-one-transformation-September-23-2026/paper.pdf",
     "date": "2026-09-23"
@@ -2808,6 +2843,11 @@
     "name": "Sharp-one-dimensional-Lieb-Thirring-inequalities-for-matrix-potentials-October-5-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/Sharp-one-dimensional-Lieb-Thirring-inequalities-for-matrix-potentials-October-5-2026/sharp-matrix-lieb-thirring.pdf",
     "date": "2026-10-05"
+  },
+  {
+    "name": "Sharp-phase-volume-thresholds-for-Newtonian-explosion-and-superhyperbolic-escape-December-29-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Sharp-phase-volume-thresholds-for-Newtonian-explosion-and-superhyperbolic-escape-December-29-2026/paper.pdf",
+    "date": "2026-12-31"
   },
   {
     "name": "Sharpness-of-the-Cyclic-Integral-Floer-Bound-Below-the-Stable-Morse-Number-October-5-2026",
@@ -3038,6 +3078,11 @@
     "name": "Symplectic-Balls-in-Symmetric-Polar-Products-September-22-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/Symplectic-Balls-in-Symmetric-Polar-Products-September-22-2026/paper.pdf",
     "date": "2026-09-22"
+  },
+  {
+    "name": "Symplectic-approximation-and-scattering-in-the-Newtonian-three-body-problem-December-29-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Symplectic-approximation-and-scattering-in-the-Newtonian-three-body-problem-December-29-2026/paper.pdf",
+    "date": "2026-12-31"
   },
   {
     "name": "Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026",
@@ -3435,9 +3480,214 @@
     "date": "2026-09-23"
   },
   {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/II/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/III/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/IV/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/IX/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/V/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VI/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VII.A/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VII.B/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VII/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VIII/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/X.A/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/X/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XI/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XII/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XIII/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XIV/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XIX/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XV.A/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XV.B/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XV/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XVI.A/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XVI.B/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XVI.C/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XVI.D/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XVI/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XVII/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XVIII/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XX/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXI/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXII/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXIII/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXIV/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXIX/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXV/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXVI.A/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXVI/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXVII/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XXVIII/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "The-arithmetic-tensor-curve-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.pdf",
+    "date": "2026-12-31"
+  },
+  {
     "name": "The-canonical-massive-continuum-limit-of-the-two-dimensional-O3-model-October-4-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/The-canonical-massive-continuum-limit-of-the-two-dimensional-O3-model-October-4-2026/massive-continuum-o3.pdf",
     "date": "2026-10-04"
+  },
+  {
+    "name": "The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/paper.pdf",
+    "date": "2026-12-31"
   },
   {
     "name": "The-circulant-Hadamard-conjecture-September-23-2026",
@@ -3840,6 +4090,11 @@
     "date": "2026-09-25"
   },
   {
+    "name": "Tidal-observation-and-steering-in-the-Newtonian-N-body-problem-December-29-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Tidal-observation-and-steering-in-the-Newtonian-N-body-problem-December-29-2026/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
     "name": "Topological-triviality-of-mu-constant-families-of-surface-singularities-September-24-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/Topological-triviality-of-mu-constant-families-of-surface-singularities-September-24-2026/main.pdf",
     "date": "2026-09-24"
@@ -4000,6 +4255,11 @@
     "date": "2026-09-24"
   },
   {
+    "name": "Universal-computation-and-algorithmic-randomness-in-Newtonian-gravity-December-29-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Universal-computation-and-algorithmic-randomness-in-Newtonian-gravity-December-29-2026/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
     "name": "Universal-cover-splitting-for-compact-Kahler-manifolds-September-23-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/Universal-cover-splitting-for-compact-Kahler-manifolds-September-23-2026/paper.pdf",
     "date": "2026-09-23"
@@ -4033,6 +4293,36 @@
     "name": "VP-and-VNP-are-different-November-23-2026",
     "url": "https://github.com/openai/math/blob/main/preprints/VP-and-VNP-are-different-November-23-2026/paper.pdf",
     "date": "2026-11-23"
+  },
+  {
+    "name": "Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "Vacuum-gravitational-collapse-II-Gravitational-radiation-and-the-endpoints-of-null-infinity-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-II-Gravitational-radiation-and-the-endpoints-of-null-infinity-December-30-2026/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "Vacuum-gravitational-collapse-III-Vacuum-waves-and-the-focusing-of-light-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-III-Vacuum-waves-and-the-focusing-of-light-December-30-2026/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "Vacuum-gravitational-collapse-IV-Stabilization-by-focused-gravitational-waves-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-IV-Stabilization-by-focused-gravitational-waves-December-30-2026/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "Vacuum-gravitational-collapse-V-Stable-attractors-and-curvature-growth-in-vacuum-collapse-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-V-Stable-attractors-and-curvature-growth-in-vacuum-collapse-December-30-2026/paper.pdf",
+    "date": "2026-12-31"
+  },
+  {
+    "name": "Vacuum-gravitational-collapse-VI-Black-hole-formation-and-the-concealment-of-vacuum-singularities-December-30-2026",
+    "url": "https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-VI-Black-hole-formation-and-the-concealment-of-vacuum-singularities-December-30-2026/paper.pdf",
+    "date": "2026-12-31"
   },
   {
     "name": "Vanishing-of-higher-bounded-Hochschild-cohomology-September-23-2026",
